@@ -1,4 +1,4 @@
-// A new project is connected the way docs/onboarding.md says: the templates are written, a
+// A new project is connected the way docs/en/project-integration.md says: the templates are written, a
 // person fills them, and the first order has to be accepted.
 import test from 'node:test';
 import assert from 'node:assert';
@@ -60,7 +60,7 @@ test('the filled templates of a new project are accepted by the first order', (t
 
 // A guide that names a script or an option that does not exist is worse than no guide.
 test('every command in the guides names a script, a subcommand and options that exist', () => {
-  const guides = ['onboarding.md', 'operating-guide.md', 'future-prompt.md', 'live-checks.md'];
+  const guides = ['en/project-integration.md', 'en/operating-guide.md', 'en/prompts.md', 'en/live-checks.md', 'he/project-integration.md', 'he/operating-guide.md'];
   let commands = 0;
   for (const guide of guides) {
     for (const line of read(path.join(TOOL_ROOT, 'docs', guide)).split(/\r?\n/)) {
