@@ -1,0 +1,29 @@
+{
+  "projectId": "«project-id»",
+  "repository": "«owner/name»",
+  "defaultBranch": "main",
+  "stack": "«node | python | ...»",
+  "type": "web",
+  "agents": { "version": "«tag or commit of AI-QA-Fix-Framework»" },
+  "environment": { "name": "local-test", "description": "«synthetic data only»", "testEnv": {}, "passThroughEnv": [] },
+  "commands": { "test": ["node", "--test"] },
+  "execution": { "isolation": "node-permission" },
+  "testingTools": ["node:test"],
+  "rules": { "businessRules": "qa/business-rules.md", "uxChecklist": "qa/ux-checklist.md" },
+  "paths": { "editable": ["src/", "tests/"], "tests": ["tests/"], "protected": [], "testConfig": [] },
+  "reports": { "dir": "reports" },
+  "secretRefs": [],
+  "approvers": ["«github login of the person who approves tickets»"],
+  "limits": {
+    "maxAttempts": 3,
+    "maxMinutes": 20,
+    "maxBudgetUsd": 2,
+    "maxTurns": 40,
+    "maxToolCalls": 80,
+    "commandTimeoutSeconds": 120,
+    "maxChangedFiles": 8,
+    "maxChangedLines": 250
+  },
+  "wip": { "inProgress": 1, "review": 1 },
+  "ai": { "usesModel": false, "liveCallsAllowed": false }
+}

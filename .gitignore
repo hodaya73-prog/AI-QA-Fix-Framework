@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets/
+
+# Local Claude Code state
+.claude/settings.local.json
+.claude/worktrees/
+
+# Run output never belongs in this repo
+reports/
+artifacts/
+traces/
+screenshots/
+playwright-report/
+test-results/
+*.log
+
+# Data and dependencies
+*.db
+*.sqlite
+*.sqlite3
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

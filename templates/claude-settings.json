@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "deny": ["PowerShell", "Agent", "WebFetch", "WebSearch", "NotebookEdit", "Read(**/.env)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [{ "type": "command", "command": "node \"__GUARD__\"", "timeout": 30, "onFailure": "block" }]
+      }
+    ]
+  }
+}

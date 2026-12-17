@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "name", "exitCode", "commit", "tree", "output"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^E-\\d{3}$" },
+    "at": { "type": "string", "maxLength": 40 },
+    "kind": { "type": "string", "enum": ["command", "probe"] },
+    "name": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,40}$" },
+    "exitCode": { "type": "integer", "minimum": 0 },
+    "timedOut": { "type": "boolean" },
+    "durationMs": { "type": "number", "minimum": 0 },
+    "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "tree": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "output": { "type": "string", "maxLength": 20000 },
+    "scriptHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "script": { "type": "string", "maxLength": 8000 }
+  }
+}
