@@ -157,9 +157,9 @@ Claude Code (subagents, hooks) · Node.js והמודל Permission Model שלו �
 
 ## אודות
 
-**[השם שלך]**
+**Hodaya Kakun | sAImplicity**
 *AI Implementation & Business Automation Specialist*
-[LinkedIn](#) · [אתר](#) · [יצירת קשר](#)
+[תיק העבודות ב-GitHub](https://github.com/hodaya73-prog)
 
 המערכת תוכננה והובלה על ידי היוצרת ו**פותחה בעזרת Claude Code**. זה פרויקט עצמאי, שאינו קשור ל-Anthropic ואינו מאושר על ידה.
 
