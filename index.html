@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI QA &amp; Fix Framework: demo video (Release Candidate)</title>
+<meta name="description" content="Demo video of the AI QA &amp; Fix Framework: two AI agents, one person in charge of every publication. Release Candidate, not production ready.">
+<meta property="og:title" content="AI QA &amp; Fix Framework: demo video">
+<meta property="og:description" content="Two AI agents test and fix software. A person decides what gets published. Release Candidate.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hodaya73-prog.github.io/AI-QA-Fix-Framework/assets/poster.jpg">
+<style>
+  :root { --cream: #fdf9f0; --ink: #262625; --muted: #5f5d57; --gold: #b8923f; --navy: #0b1f3a; --teal: #2dd4bf; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--cream); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: var(--ink); text-decoration-color: var(--gold); text-underline-offset: 3px; text-decoration-thickness: 2px; }
+  a:hover { color: var(--gold); }
+  .banner { display: block; width: 100%; max-width: 1400px; margin: 0 auto; height: auto; }
+  main { max-width: 1040px; margin: 0 auto; padding: 0 20px 48px; }
+  .rule { height: 3px; background: var(--gold); border: 0; margin: 8px 0 28px; }
+  h1 { font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.1; letter-spacing: -0.02em; font-weight: 900; }
+  h1 em { font-style: normal; color: var(--gold); }
+  .lead { margin-top: 10px; font-size: 1.15rem; color: var(--muted); }
+  .rc { display: inline-block; margin-top: 16px; background: var(--gold); color: var(--cream); font-weight: 800; letter-spacing: 0.12em; font-size: 0.85rem; padding: 6px 14px; border-radius: 8px; }
+  .player { margin-top: 24px; background: var(--navy); border-radius: 14px; overflow: hidden; box-shadow: 0 6px 24px rgba(38,38,37,0.18); }
+  video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--navy); }
+  .meta { margin-top: 10px; font-size: 0.95rem; color: var(--muted); }
+  .links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 11px 20px; border-radius: 10px; border: 2px solid var(--gold); font-weight: 700; text-decoration: none; color: var(--ink); }
+  .btn.primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .btn.primary:hover { color: var(--teal); }
+  .btn:hover { color: var(--gold); }
+  .note { margin-top: 30px; border-left: 5px solid var(--gold); background: #fff; padding: 16px 20px; border-radius: 0 10px 10px 0; }
+  .note h2 { font-size: 1.05rem; margin-bottom: 6px; }
+  .note ul { margin: 8px 0 0 20px; }
+  .note li { margin: 3px 0; }
+  .who { margin-top: 30px; }
+  .who strong { font-size: 1.15rem; }
+  footer { margin-top: 28px; font-size: 0.9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<img class="banner" src="assets/saimplicity-banner.png" alt="sAImplicity: where intelligence meets simplicity" width="2000" height="667">
+<main>
+  <hr class="rule">
+  <h1>AI QA &amp; Fix <em>Framework</em></h1>
+  <p class="lead">Two AI agents test and fix software. A person decides what gets published.</p>
+  <span class="rc">RELEASE CANDIDATE</span>
+
+  <div class="player">
+    <video controls preload="metadata" playsinline poster="assets/poster.jpg">
+      <source src="assets/AI-QA-Fix-Framework-demo.mp4" type="video/mp4">
+      Your browser cannot play this video. <a href="assets/AI-QA-Fix-Framework-demo.mp4">Download the MP4</a>.
+    </video>
+  </div>
+  <p class="meta">Demo video, 1 minute 49 seconds, English, with background music.</p>
+
+  <div class="links">
+    <a class="btn primary" href="https://github.com/hodaya73-prog/AI-QA-Fix-Framework">View the repository on GitHub</a>
+    <a class="btn" href="https://github.com/hodaya73-prog/AI-QA-Fix-Framework/releases/tag/demo-video-v1">Release page</a>
+    <a class="btn" href="https://github.com/hodaya73-prog/AI-QA-Fix-Framework/blob/main/README.he.md">README בעברית</a>
+  </div>
+
+  <section class="note" aria-labelledby="honest">
+    <h2 id="honest">What this is, and what is not yet proven</h2>
+    <p><strong>Release Candidate, not production ready.</strong> Do not use it on client code.</p>
+    <ul>
+      <li>The worked example in the video (an order of exactly 50 charged for shipping) is a <strong>synthetic illustration</strong> that uses a scripted stand-in for the model. It is not a live run.</li>
+      <li>The <strong>116 automated tests</strong> pass against stand-ins for the model and for GitHub.</li>
+      <li><strong>Not yet proven:</strong> a live agent run with a real model, the full cycle on real GitHub, and network isolation for project code.</li>
+    </ul>
+    <p style="margin-top:8px">Details: <a href="https://github.com/hodaya73-prog/AI-QA-Fix-Framework#what-is-proven-and-what-is-not">what is proven and what is not</a>.</p>
+  </section>
+
+  <section class="who">
+    <p><strong>Hodaya Kakun</strong> | sAImplicity</p>
+    <p>AI Implementation &amp; Business Automation Specialist</p>
+  </section>
+
+  <footer>
+    Developed with Claude Code. Apache-2.0. An independent project, not affiliated with or endorsed by Anthropic.
+    This page loads no external scripts, fonts or trackers.
+  </footer>
+</main>
+</body>
+</html>
