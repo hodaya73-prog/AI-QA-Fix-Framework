@@ -4,6 +4,9 @@
 
 Thank you for looking. The project is a Release Candidate, so issues that report a gap between the documents and the code are especially welcome.
 
+## Feedback
+Use **Issues** for bug reports and improvement requests (there are forms for both) and **Pull Requests** for changes. English and Hebrew are both welcome.
+
 ## Before you start
 - Open an issue and describe the problem before writing a large change.
 - Report security problems privately: see [SECURITY.md](SECURITY.md).

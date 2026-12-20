@@ -1,0 +1,52 @@
+name: Bug report
+description: Something does not work as the documents or the tests say it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting. English or Hebrew is fine.
+        **Do not paste credentials, tokens, personal data or client code.** For a security problem, use the private route in SECURITY.md instead of this form.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Commands you ran, in order. A synthetic project is best.
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Framework commit or release
+      placeholder: "for example 867ebc5"
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: Windows version, Node.js version (`node --version`), Git version, Claude Code version if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Relevant output, with local paths and personal details removed.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed credentials, personal data and client code from this report.
+          required: true
+        - label: This is not a security vulnerability (those go through SECURITY.md).
+          required: true
