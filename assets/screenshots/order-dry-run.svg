@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 160" width="980" height="160" role="img" aria-label="Checking a connection without starting an agent">
+<title>Checking a connection without starting an agent</title>
+<rect width="980" height="160" rx="14" fill="#0B1F3A"/>
+<rect width="980" height="44" rx="14" fill="#12305A"/>
+<circle cx="24" cy="22" r="6" fill="#2DD4BF"/><circle cx="44" cy="22" r="6" fill="#2DD4BF" fill-opacity="0.5"/><circle cx="64" cy="22" r="6" fill="#2DD4BF" fill-opacity="0.25"/>
+<text x="88" y="27" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Checking a connection without starting an agent</text>
+<text x="28" y="80" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#2DD4BF" xml:space="preserve">PS&gt; node scripts\order.mjs qa --config config.json --repo repo --workspace ws --exchange ex --dry-run</text>
+<text x="28" y="104" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">all checks passed for qa on 13b9d24f5652a5b8cc08faad0f8f24f9fece9962; nothing was created</text>
+<text x="28" y="142" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#A9C1DC">Real output of this release on the synthetic sample project. Arguments shortened. Drawn as an image.</text>
+</svg>

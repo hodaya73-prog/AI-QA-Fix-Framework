@@ -30,3 +30,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# These two hold published examples and images, not run output
+!examples/reports/
+!assets/screenshots/

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 280" width="980" height="280" role="img" aria-label="Automated tests on a clean clone">
+<title>Automated tests on a clean clone</title>
+<rect width="980" height="280" rx="14" fill="#0B1F3A"/>
+<rect width="980" height="44" rx="14" fill="#12305A"/>
+<circle cx="24" cy="22" r="6" fill="#2DD4BF"/><circle cx="44" cy="22" r="6" fill="#2DD4BF" fill-opacity="0.5"/><circle cx="64" cy="22" r="6" fill="#2DD4BF" fill-opacity="0.25"/>
+<text x="88" y="27" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Automated tests on a clean clone</text>
+<text x="28" y="80" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#2DD4BF" xml:space="preserve">PS&gt; node --test "tests/*.test.mjs"</text>
+<text x="28" y="104" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">ℹ tests 116</text>
+<text x="28" y="128" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">ℹ pass 116</text>
+<text x="28" y="152" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">ℹ fail 0</text>
+<text x="28" y="176" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">ℹ cancelled 0</text>
+<text x="28" y="200" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">ℹ skipped 0</text>
+<text x="28" y="224" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">ℹ duration_ms 448252.2988</text>
+<text x="28" y="262" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#A9C1DC">Real output of this release: the summary lines only. Stand-ins replace the model and GitHub. Drawn as an image.</text>
+</svg>

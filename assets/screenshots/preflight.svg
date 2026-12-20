@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 304" width="980" height="304" role="img" aria-label="Preflight refuses an account that is not isolated">
+<title>Preflight refuses an account that is not isolated</title>
+<rect width="980" height="304" rx="14" fill="#0B1F3A"/>
+<rect width="980" height="44" rx="14" fill="#12305A"/>
+<circle cx="24" cy="22" r="6" fill="#2DD4BF"/><circle cx="44" cy="22" r="6" fill="#2DD4BF" fill-opacity="0.5"/><circle cx="64" cy="22" r="6" fill="#2DD4BF" fill-opacity="0.25"/>
+<text x="88" y="27" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Preflight refuses an account that is not isolated</text>
+<text x="28" y="80" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#2DD4BF" xml:space="preserve">PS&gt; node scripts\preflight.mjs</text>
+<text x="28" y="104" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="700" fill="#FFFFFF" xml:space="preserve">FAIL isolation: &lt;reasons for this account removed&gt;</text>
+<text x="28" y="128" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">OK   node: Node v24.19.0, also the "node" in PATH</text>
+<text x="28" y="152" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">OK   claude: Claude Code 2.1.304</text>
+<text x="28" y="176" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">OK   agent-system: commit 761e071, no local changes (no order: the pinned version</text>
+<text x="28" y="200" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">     was not compared)</text>
+<text x="28" y="224" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="700" fill="#FFFFFF" xml:space="preserve">FAIL live-checks: no record of live checks (C:\qa-exchange\live-checks.json does not exist)</text>
+<text x="28" y="248" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="400" fill="#D7E6F7" xml:space="preserve">preflight failed: 2 of 5 checks</text>
+<text x="28" y="286" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#A9C1DC">Real output of this release, shortened: the machine-specific reasons were removed. Drawn as an image.</text>
+</svg>
