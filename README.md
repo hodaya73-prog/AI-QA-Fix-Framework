@@ -10,6 +10,14 @@ Reusable QA and bug-fixing agents built on Claude Code, with automated tests, se
 > [!IMPORTANT]
 > **Release Candidate, not production ready.** The automated tests pass with a stand-in for the model and for GitHub. **No agent has yet run with a live model**, and no full cycle has run against real GitHub. Do not use it on client code. See [what is proven and what is not](#what-is-proven-and-what-is-not).
 
+<p align="center">
+  <a href="https://github.com/hodaya73-prog/AI-QA-Fix-Framework/releases/tag/demo-video-v1">
+    <img src="assets/demo-video-preview.png" alt="Demo video: AI QA & Fix Framework, Release Candidate" width="720">
+  </a>
+</p>
+
+**Demo video (1:49, English, with music):** [watch on the release page](https://github.com/hodaya73-prog/AI-QA-Fix-Framework/releases/tag/demo-video-v1) · [download the MP4](https://github.com/hodaya73-prog/AI-QA-Fix-Framework/releases/download/demo-video-v1/AI-QA-Fix-Framework-demo.mp4) (11.9 MB). The worked example in the video is a synthetic illustration that uses a stand-in for the model. It is not a live run.
+
 ## Why it exists
 AI can find and fix defects quickly. The risk is everything around that speed: a "fix" that weakens a test, a claim without proof, an instruction hidden in a ticket, a change published without anyone reading it.
 

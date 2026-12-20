@@ -11,6 +11,14 @@
 
 > **Release Candidate, לא מוכן ל-production.** הבדיקות האוטומטיות עוברות עם תחליף למודל ול-GitHub. **עוד לא רץ אף סוכן עם מודל אמיתי**, ולא בוצע מחזור מלא מול GitHub אמיתי. אין להשתמש על קוד של לקוח. ראו [מה הוכח ומה לא](#מה-הוכח-ומה-לא).
 
+<p align="center">
+  <a href="https://github.com/hodaya73-prog/AI-QA-Fix-Framework/releases/tag/demo-video-v1">
+    <img src="assets/demo-video-preview.png" alt="סרטון הדגמה: AI QA & Fix Framework, Release Candidate" width="720">
+  </a>
+</p>
+
+**סרטון הדגמה (1:49, באנגלית, עם מוזיקה):** [צפייה בעמוד ה-Release](https://github.com/hodaya73-prog/AI-QA-Fix-Framework/releases/tag/demo-video-v1) · [הורדת קובץ ה-MP4](https://github.com/hodaya73-prog/AI-QA-Fix-Framework/releases/download/demo-video-v1/AI-QA-Fix-Framework-demo.mp4) (11.9MB). הדוגמה בסרטון היא המחשה סינתטית עם תחליף למודל, לא הרצה חיה.
+
 ## למה זה קיים
 AI יודע למצוא ולתקן תקלות מהר. הסיכון הוא במה שמסביב למהירות: "תיקון" שמחליש בדיקה, טענה בלי הוכחה, הוראה שמוסתרת בתוך טיקט, שינוי שמתפרסם בלי שאיש קרא אותו.
 
