@@ -179,9 +179,9 @@ assets/           diagrams and images
 
 ## About
 
-**[YOUR NAME]**
+**Hodaya Kakun | sAImplicity**
 *AI Implementation & Business Automation Specialist*
-[LinkedIn](#) · [Website](#) · [Contact](#)
+[GitHub portfolio](https://github.com/hodaya73-prog)
 
 This framework was designed and directed by its author and **developed with Claude Code**. It is an independent project, not affiliated with or endorsed by Anthropic.
 
